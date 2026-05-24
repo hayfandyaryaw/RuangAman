@@ -32,7 +32,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight"
             >
-              Ruang aman untuk kesejahteraan digital Anda.
+              Ruang aman untuk melaporkan cyberbullying.
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -40,7 +40,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
               transition={{ duration: 0.8, delay: 0.4 }}
               className="text-xl text-white/70 leading-relaxed"
             >
-              Bergabung dengan ribuan pengguna yang telah menemukan perlindungan dan dukungan melalui platform kami.
+              Laporkan kasus cyberbullying secara aman dan anonim. Dapatkan informasi edukasi dan bantuan yang kamu butuhkan.
             </motion.p>
           </div>
 
@@ -48,20 +48,13 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex items-center gap-6"
+            className="flex items-center gap-4"
           >
-            <div className="flex -space-x-3">
-              {["RW", "AP", "SN", "BH"].map((initials, i) => (
-                <div
-                  key={i}
-                  className="w-10 h-10 rounded-full bg-white/20 border-2 border-white/30 flex items-center justify-center text-white text-xs font-bold backdrop-blur-sm"
-                >
-                  {initials}
-                </div>
-              ))}
+            <div className="w-10 h-10 rounded-full bg-white/20 border-2 border-white/30 flex items-center justify-center backdrop-blur-sm">
+              <ShieldCheck className="w-5 h-5 text-white" weight="fill" />
             </div>
             <div className="text-white/80 text-sm">
-              <span className="font-bold text-white">25.000+</span> pengguna aktif
+              Platform pelaporan dan edukasi cyberbullying
             </div>
           </motion.div>
         </div>

@@ -53,7 +53,7 @@ export default function ProfilePage() {
               <AvatarFallback className="bg-primary/20 text-primary font-bold text-2xl">FA</AvatarFallback>
             </Avatar>
             <h2 className="text-2xl font-bold mb-1 text-foreground">Fandy</h2>
-            <p className="text-muted-foreground font-medium mb-6">fandy@contoh.com</p>
+            <p className="text-muted-foreground font-medium mb-6">fandy@gmail.com</p>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-400 text-sm font-semibold border border-green-200 dark:border-green-800">
               <ShieldCheck className="w-4 h-4" weight="fill" />
               Akun Terverifikasi
@@ -98,7 +98,7 @@ export default function ProfilePage() {
                 <Label htmlFor="email" className="text-base text-foreground flex items-center gap-2">
                   <EnvelopeSimple className="w-4 h-4" /> Email
                 </Label>
-                <Input id="email" type="email" defaultValue="fandy@contoh.com" className="h-12 rounded-2xl bg-background border-border text-base px-5 focus-visible:ring-primary" />
+                <Input id="email" type="email" defaultValue="fandy@gmail.com" className="h-12 rounded-2xl bg-background border-border text-base px-5 focus-visible:ring-primary" />
               </div>
               <div className="space-y-3">
                 <Label htmlFor="phone" className="text-base text-foreground flex items-center gap-2">
@@ -111,7 +111,7 @@ export default function ProfilePage() {
               <Label htmlFor="bio" className="text-base text-foreground">Bio</Label>
               <Textarea
                 id="bio"
-                defaultValue="Advokator keamanan digital dan kesehatan mental."
+                defaultValue="Pengguna RuangAman."
                 className="min-h-[100px] resize-none rounded-2xl bg-background border-border text-base p-5 focus-visible:ring-primary"
               />
             </div>

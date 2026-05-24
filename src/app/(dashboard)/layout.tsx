@@ -90,7 +90,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             </Avatar>
             <div className="overflow-hidden">
               <p className="text-base font-semibold text-foreground truncate">Fandy</p>
-              <p className="text-sm text-muted-foreground truncate">fandy@contoh.com</p>
+              <p className="text-sm text-muted-foreground truncate">fandy@gmail.com</p>
             </div>
           </div>
           <Button variant="ghost" className="w-full justify-start gap-3 text-muted-foreground hover:text-red-600 hover:bg-red-50 rounded-xl h-12 text-base font-medium">

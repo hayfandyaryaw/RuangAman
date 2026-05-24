@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { ShieldCheck, Eye, EyeSlash, EnvelopeSimple, Lock, User, GoogleLogo, GithubLogo, CheckCircle } from "@phosphor-icons/react";
+import { ShieldCheck, Eye, EyeSlash, EnvelopeSimple, Lock, User, CheckCircle } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 
 export default function RegisterPage() {
@@ -67,36 +67,8 @@ export default function RegisterPage() {
           Buat akun baru
         </h1>
         <p className="text-lg text-muted-foreground">
-          Mulai perjalanan Anda menuju keamanan digital.
+          Daftar untuk mulai menggunakan platform RuangAman.
         </p>
-      </div>
-
-      {/* Social Register */}
-      <div className="grid grid-cols-2 gap-3 mb-8">
-        <Button
-          variant="outline"
-          className="h-12 rounded-2xl border-border bg-card hover:bg-secondary text-foreground font-semibold gap-2.5 shadow-sm"
-        >
-          <GoogleLogo className="w-5 h-5" weight="bold" />
-          Google
-        </Button>
-        <Button
-          variant="outline"
-          className="h-12 rounded-2xl border-border bg-card hover:bg-secondary text-foreground font-semibold gap-2.5 shadow-sm"
-        >
-          <GithubLogo className="w-5 h-5" weight="bold" />
-          GitHub
-        </Button>
-      </div>
-
-      {/* Divider */}
-      <div className="relative mb-8">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-border" />
-        </div>
-        <div className="relative flex justify-center text-sm">
-          <span className="bg-background px-4 text-muted-foreground font-medium">atau daftar dengan email</span>
-        </div>
       </div>
 
       {/* Register Form */}
@@ -126,7 +98,7 @@ export default function RegisterPage() {
               id="email"
               name="email"
               type="email"
-              placeholder="nama@contoh.com"
+              placeholder="email@gmail.com"
               value={formData.email}
               onChange={handleChange}
               required
